@@ -1,0 +1,24 @@
+{
+  "iri": "795a389f-0b63-4654-a2ea-e09acb9e6b41",
+  "projectIri": "795a389f-0b63-4654-a2ea-e09acb9e6b41",
+  "types": [
+    "http://dataspecer.com/resources/v1/psm"
+  ],
+  "userMetadata": {
+    "label": {
+      "en": "Language system",
+      "cs": "Language system"
+    },
+    "description": {
+      "en": "Data structure for Language system. A system of signs, symbols, sounds, gestures, or rules used in communication, e.g. a language.",
+      "cs": "Datová struktura pro Language system. A system of signs, symbols, sounds, gestures, or rules used in communication, e.g. a language."
+    }
+  },
+  "metadata": {
+    "creationDate": "2026-04-13T14:14:35.275Z",
+    "modificationDate": "2026-04-13T14:15:10.914Z"
+  },
+  "_version": 1,
+  "_exportVersion": 2,
+  "_exportedBy": "http://localhost:3100"
+}

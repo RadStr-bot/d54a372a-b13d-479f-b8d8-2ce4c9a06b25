@@ -1,0 +1,20 @@
+{
+  "iri": "d54a372a-b13d-479f-b8d8-2ce4c9a06b25/fda4bd64-1634-45a4-a39e-ebaa365be8c9/vocabulary",
+  "projectIri": "fd5b0f47-a319-4425-95a1-abf50e34400a",
+  "types": [
+    "http://dataspecer.com/resources/local/semantic-model"
+  ],
+  "userMetadata": {
+    "label": {
+      "en": "DataCite"
+    },
+    "documentBaseUrl": "https://michalmed.github.io/DataCite/en/"
+  },
+  "metadata": {
+    "creationDate": "2026-04-13T14:14:44.918Z",
+    "modificationDate": "2026-04-13T14:15:13.220Z"
+  },
+  "_version": 1,
+  "_exportVersion": 2,
+  "_exportedBy": "http://localhost:3100"
+}

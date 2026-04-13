@@ -1,0 +1,19 @@
+{
+  "iri": "8yoba",
+  "projectIri": "8yoba",
+  "types": [
+    "https://dataspecer.com/core/model-descriptor/pim-store-wrapper"
+  ],
+  "userMetadata": {
+    "label": {
+      "en": "vCard Ontology"
+    }
+  },
+  "metadata": {
+    "creationDate": "2026-04-13T14:14:35.538Z",
+    "modificationDate": "2026-04-13T14:15:10.990Z"
+  },
+  "_version": 1,
+  "_exportVersion": 2,
+  "_exportedBy": "http://localhost:3100"
+}

@@ -1,0 +1,24 @@
+{
+  "iri": "ce434b23-3e88-46b8-9137-94968f74e722",
+  "projectIri": "ce434b23-3e88-46b8-9137-94968f74e722",
+  "types": [
+    "http://dataspecer.com/resources/v1/psm"
+  ],
+  "userMetadata": {
+    "label": {
+      "cs": "Funding reference",
+      "en": "Funding reference"
+    },
+    "description": {
+      "cs": "Datová struktura pro Funding reference. Information about financial support (funding) for the resource being registered.",
+      "en": "Data structure for Funding reference. Information about financial support (funding) for the resource being registered."
+    }
+  },
+  "metadata": {
+    "creationDate": "2026-04-13T14:14:31.449Z",
+    "modificationDate": "2026-04-13T14:15:10.108Z"
+  },
+  "_version": 1,
+  "_exportVersion": 2,
+  "_exportedBy": "http://localhost:3100"
+}

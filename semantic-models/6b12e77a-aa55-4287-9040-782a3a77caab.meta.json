@@ -1,0 +1,22 @@
+{
+  "iri": "6b12e77a-aa55-4287-9040-782a3a77caab",
+  "projectIri": "6b12e77a-aa55-4287-9040-782a3a77caab",
+  "types": [
+    "http://dataspecer.com/resources/local/semantic-model"
+  ],
+  "userMetadata": {
+    "label": {
+      "en": "Czech Core Metadata Model"
+    },
+    "description": {
+      "en": "Semantic model for the profile"
+    }
+  },
+  "metadata": {
+    "creationDate": "2026-04-13T14:14:29.567Z",
+    "modificationDate": "2026-04-13T14:15:09.924Z"
+  },
+  "_version": 1,
+  "_exportVersion": 2,
+  "_exportedBy": "http://localhost:3100"
+}

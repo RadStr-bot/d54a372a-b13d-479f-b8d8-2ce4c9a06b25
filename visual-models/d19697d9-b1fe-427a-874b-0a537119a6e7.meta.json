@@ -1,0 +1,22 @@
+{
+  "iri": "d19697d9-b1fe-427a-874b-0a537119a6e7",
+  "projectIri": "d19697d9-b1fe-427a-874b-0a537119a6e7",
+  "types": [
+    "http://dataspecer.com/resources/local/visual-model"
+  ],
+  "userMetadata": {
+    "label": {
+      "en": "View for Czech Core Metadata Model"
+    },
+    "description": {
+      "en": "View model for the profile"
+    }
+  },
+  "metadata": {
+    "creationDate": "2026-04-13T14:14:29.706Z",
+    "modificationDate": "2026-04-13T14:15:09.949Z"
+  },
+  "_version": 1,
+  "_exportVersion": 2,
+  "_exportedBy": "http://localhost:3100"
+}
